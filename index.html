@@ -45,6 +45,7 @@
 /* Readable summaries and more balanced application previews */
 .copy{padding:36px 40px}.subtitle{font-size:1.13rem;line-height:1.4;color:var(--ink);margin-bottom:20px}.detail{line-height:1.62;font-size:.96rem}.detail b{font-size:.82rem;text-transform:uppercase;letter-spacing:.045em;color:var(--muted);margin-bottom:5px}.detail.result{border-left:3px solid #b9d0ed;padding-left:14px;margin:20px 0}.detail.result b{color:var(--accent)}.tags{margin-top:18px}.visual.screenshot-hero{padding:24px;gap:14px}.phone-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:100%;max-width:450px;align-items:center}.phone-pair .shot-link{width:100%;border-radius:12px}.phone-pair img{width:100%;height:auto;max-height:none;aspect-ratio:684/1536;object-fit:contain}.phone-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.case-body{gap:26px 36px}.case-body h4{font-size:1.12rem}.case-body p{line-height:1.7}.project-gallery{background:#f6f8fc;border:1px solid var(--line);border-radius:12px;padding:20px}.project-gallery h4{margin-bottom:4px}.project-gallery figcaption{margin-top:10px}.case-study summary .case-label{font-size:.82rem}.case-study summary{background:#f9fbfd}.case-study summary:hover{background:#edf4fd}
 @media(max-width:840px){.copy{padding:30px}.phone-pair{max-width:380px}.phone-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:460px){.copy{padding:23px}.visual.screenshot-hero{padding:18px}.phone-pair{gap:9px}.project-gallery{padding:13px}.case-body{gap:18px}.case-body h4{font-size:1.04rem}}
+.hero-note p+p{margin-top:12px}
 </style>
 </head>
 <body>
@@ -52,7 +53,7 @@
 <main id="top" class="wrap">
 <section class="hero" aria-labelledby="intro">
 <div><div class="eyebrow">Software development &amp; data engineering</div><h1 id="intro">I build software that <span>solves practical problems.</span></h1><p class="lede">I'm Elliot, a software developer and data engineer. I build tools that make everyday work easier, from the first idea to a working application. The projects below are software I developed independently in my own time.</p><div class="actions"><a class="button primary" href="#projects">Explore my projects</a><a class="button" href="https://github.com/ElliotCurrie" target="_blank" rel="noopener noreferrer">GitHub profile</a></div></div>
-<aside class="hero-note"><strong>Problem first. Technology second.</strong>Python is my preferred language, but I choose technologies based on what the problem requires.</aside>
+<aside class="hero-note"><strong>Problem first. Technology second.</strong><p>I started with Excel, moved to Power BI when I needed better reporting, and learned Power Automate to work with APIs. Its limitations led me to Python. I took a similar approach with databases, moving from SQLite to PostgreSQL when I needed concurrent writes.</p><p>If a spreadsheet solves the problem, I'll use a spreadsheet. If a workload demands more performance than Python can deliver, I'll explore a compiled language. That's how I've developed my skills: by learning what the problem requires.</p></aside>
 </section>
 <section id="projects" aria-labelledby="projects-title">
 <div class="section-title"><h2 id="projects-title">Selected personal projects</h2><span>Three problems, three working applications</span></div>
@@ -142,6 +143,7 @@
 <section id="approach" class="approach"><div class="eyebrow">How I work</div><h2>From a problem to a working solution.</h2><div class="principles"><article><h3>Start with the problem</h3><p>Understand how people actually work. PunchCard came from using the tools myself and recognising that recording time was an avoidable administrative burden.</p></article><article><h3>Make deliberate trade-offs</h3><p>Balance reliability, development speed and operating constraints. A technically elegant solution is not necessarily useful if it is difficult to adopt or maintain.</p></article><article><h3>Own the outcome</h3><p>Take responsibility for the whole solution, from architecture through deployment and use. Reassess further investment when the problem or environment changes.</p></article></div></section>
 </main><footer><div class="wrap"><span>© Elliot Currie · Personal project portfolio · Hosted on GitHub Pages</span><a href="https://github.com/ElliotCurrie" target="_blank" rel="noopener noreferrer">GitHub</a></div></footer>
 </body></html>
+
 
 
 
